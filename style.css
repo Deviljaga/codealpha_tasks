@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle, #000000, #050505);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container */
+.container {
+    width: 360px;
+    padding: 35px;
+    text-align: center;
+    border-radius: 15px;
+    background: rgba(0, 0, 0, 0.85);
+    border: 2px solid transparent;
+    animation: neonBorder 3s infinite alternate;
+}
+
+/* Neon Border Animation */
+@keyframes neonBorder {
+    0% { box-shadow: 0 0 15px cyan; border-color: cyan; }
+    33% { box-shadow: 0 0 20px #ff00ff; border-color: #ff00ff; }
+    66% { box-shadow: 0 0 20px #00ff99; border-color: #00ff99; }
+    100% { box-shadow: 0 0 25px #8a2be2; border-color: #8a2be2; }
+}
+
+h1 {
+    color: cyan;
+    text-shadow: 0 0 12px cyan;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    background: black;
+    border: 1px solid cyan;
+    border-radius: 6px;
+    color: cyan;
+    font-size: 16px;
+    outline: none;
+    box-shadow: 0 0 10px cyan inset;
+}
+
+/* Calendar icon neon */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1) drop-shadow(0 0 5px cyan);
+    cursor: pointer;
+}
+
+/* Button */
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background: black;
+    color: cyan;
+    border: 2px solid cyan;
+    border-radius: 8px;
+    box-shadow: 0 0 15px cyan;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, cyan, #ff00ff, #00ff99);
+    color: black;
+    box-shadow: 0 0 30px cyan;
+}
+
+/* Result */
+.result {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #00ff99;
+    text-shadow: 0 0 10px #00ff99;
+}
+
+/* Error */
+.error {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #ff4d4d;
+    text-shadow: 0 0 5px red;
+}
